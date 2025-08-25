@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dario Yepez - Desarrollador Web</title>
+    <link rel="stylesheet" href="css/estyle.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>Dario Yepez</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Bienvenida -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>¡Hola! Soy Dario Yepez</h1>
+                <p class="hero-subtitle">Desarrollador web de Fundetec.</p>
+                <p class="hero-description">Especializado en crear experiencias web modernas y funcionales que impulsen tu negocio al siguiente nivel.</p>
+                <div class="hero-buttons">
+                    <a href="#servicios" class="btn btn-primary">Ver Servicios</a>
+                    <a href="#contacto" class="btn btn-secondary">Contáctame</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-img">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Dario Yepez</h3>
+                    <p>Desarrollador Web</p>
+                    <div class="profile-contact">
+                        <p><i class="fas fa-envelope"></i> dariojoseyepes274@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> 3135871887</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Diseño Web</h3>
+                    <p>Creación de diseños web atractivos y modernos que reflejen la identidad de tu marca y capturen la atención de tus usuarios.</p>
+                    <ul>
+                        <li>Diseño responsive</li>
+                        <li>UI/UX optimizado</li>
+                        <li>Prototipado</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Desarrollo Frontend</h3>
+                    <p>Desarrollo de interfaces web interactivas y funcionales utilizando las últimas tecnologías y mejores prácticas.</p>
+                    <ul>
+                        <li>HTML5, CSS3, JavaScript</li>
+                        <li>React, Vue.js</li>
+                        <li>Optimización SEO</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Mantenimiento</h3>
+                    <p>Mantenimiento continuo de tu sitio web para asegurar su funcionamiento óptimo y actualizaciones necesarias.</p>
+                    <ul>
+                        <li>Actualizaciones regulares</li>
+                        <li>Backup y seguridad</li>
+                        <li>Soporte técnico</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel de Imágenes -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galería de Trabajos</h2>
+            <div class="carousel">
+                <div class="carousel-container" id="carouselContainer">
+                    <div class="carousel-slide active">
+                        <img src="https://via.placeholder.com/800x400/3498db/ffffff?text=Diseño+Web+Moderno" alt="Diseño Web">
+                        <div class="slide-content">
+                            <h3>Diseño Web Moderno</h3>
+                            <p>Interfaces atractivas y funcionales</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://via.placeholder.com/800x400/e74c3c/ffffff?text=Desarrollo+Frontend" alt="Frontend">
+                        <div class="slide-content">
+                            <h3>Desarrollo Frontend</h3>
+                            <p>Código limpio y optimizado</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://via.placeholder.com/800x400/2ecc71/ffffff?text=Mantenimiento+Web" alt="Mantenimiento">
+                        <div class="slide-content">
+                            <h3>Mantenimiento Web</h3>
+                            <p>Soporte continuo y actualizaciones</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://via.placeholder.com/800x400/f39c12/ffffff?text=Proyectos+Responsivos" alt="Responsive">
+                        <div class="slide-content">
+                            <h3>Proyectos Responsivos</h3>
+                            <p>Adaptados a todos los dispositivos</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="carousel-indicators" id="indicators"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctame</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-photo">
+                        <div class="photo-placeholder">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                    </div>
+                    <h3>Dario Yepez</h3>
+                    <p class="contact-title">Desarrollador Web Frontend</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>dariojoseyepes274@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>3135871887</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Colombia</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <h3>Envíame un mensaje</h3>
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Servicio de interés</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="diseno-web">Diseño Web</option>
+                            <option value="desarrollo-frontend">Desarrollo Frontend</option>
+                            <option value="mantenimiento">Mantenimiento</option>
+                            <option value="consulta">Consultoría</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Cuéntame sobre tu proyecto..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dario Yepez</h3>
+                    <p>Desarrollador web especializado en crear experiencias digitales excepcionales.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Diseño Web</a></li>
+                        <li><a href="#servicios">Desarrollo Frontend</a></li>
+                        <li><a href="#servicios">Mantenimiento</a></li>
+                        <li><a href="#contacto">Consultoría</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-envelope"></i> dariojoseyepes274@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> 3135871887</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Colombia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dario Yepez. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
